@@ -1,25 +1,22 @@
 # Advanced Packet Sniffer + ARP Spoofing Detector
 
-## Overview
-
-This project is a Python-based cybersecurity tool that captures network packets in real time and detects possible ARP spoofing attacks using Scapy.
+A Python-based network monitoring and security tool developed for Cybersecurity learning and packet analysis.
 
 ## Features
 
-* Real-time packet capture
-* Displays source and destination IP addresses
-* Displays protocol information
-* Packet length monitoring
-* Packet logging to a text file
-* ARP spoofing detection
-* Multi-threaded implementation
+* Capture network packets in real time
+* Display source and destination IP addresses
+* Identify packet protocols
+* Monitor packet lengths
+* Log captured packets to a file
+* Detect possible ARP spoofing attacks
+* Generate security alerts
 
 ## Technologies Used
 
 * Python
 * Scapy
-* Networking Fundamentals
-* Cybersecurity Concepts
+* Threading
 
 ## Project Structure
 
@@ -33,44 +30,35 @@ Advanced_Packet_Sniffer/
 
 ├── requirements.txt
 
-├── README.md
-
 ├── logs/
 
 │   └── packets.txt
 
 └── screenshots/
 
-## Installation
+## How It Works
 
-Install Scapy:
+1. Start packet capture.
+2. Monitor network traffic in real time.
+3. Extract source IP, destination IP, protocol, and packet length.
+4. Log packet details to a file.
+5. Monitor ARP traffic for MAC address changes.
+6. Generate alerts when suspicious ARP activity is detected.
 
-pip install -r requirements.txt
+## Screenshots
 
-## Run the Project
+### Packet Capture Output 1
 
-python main.py
+![Packet Capture 1](screenshots/output1.png)
 
-## Sample Output
+### Packet Capture Output 2
 
-[+] Packet Captured
+![Packet Capture 2](screenshots/output2.png)
 
-Source IP : 192.168.1.10
+### Packet Capture Output 3
 
-Destination IP : 8.8.8.8
+![Packet Capture 3](screenshots/output3.png)
 
-Protocol : TCP
+### Logged Packet Data
 
-Packet Length : 60
-
-## Learning Outcomes
-
-* Network packet analysis
-* Traffic monitoring
-* ARP spoofing detection
-* Python scripting for cybersecurity
-* Scapy usage
-
-## Author
-
-Nadeem Najumudeen
+![Log File](screenshots/log_file.png)
